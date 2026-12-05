@@ -1,0 +1,13 @@
+langchain>=0.3.0
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+langchain-google-genai>=4.5.4
+langgraph
+faiss-cpu
+sentence-transformers
+pypdf
+streamlit
+python-dotenv
+ragas
